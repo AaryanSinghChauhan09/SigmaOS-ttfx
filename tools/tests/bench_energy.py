@@ -146,7 +146,7 @@ def meter(powercap: Path, supply: Path):
 def renamed(scratch: str) -> Path:
     """A copy of the binary under a name nothing else is looking for.
 
-    Omarchy's lock and screensaver scripts `pkill -x ttfx` to stop the
+    SigmaOS's lock and screensaver scripts `pkill -x ttfx` to stop the
     screensaver, which also ends a benchmark run that an idle machine locks
     in the middle of.
     """

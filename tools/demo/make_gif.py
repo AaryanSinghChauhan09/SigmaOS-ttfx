@@ -21,7 +21,7 @@ import os
 
 # Overridable so the same renderer handles a short word or the full ASCII logo.
 TEXT_FILE = os.environ.get("TTFX_DEMO_TEXT_FILE")
-TEXT = Path(TEXT_FILE).read_text().rstrip("\n") if TEXT_FILE else "Omarchy"
+TEXT = Path(TEXT_FILE).read_text().rstrip("\n") if TEXT_FILE else "SigmaOS"
 COLS = int(os.environ.get("TTFX_DEMO_COLS", 44))
 ROWS = int(os.environ.get("TTFX_DEMO_ROWS", 13))
 CELL_W = float(os.environ.get("TTFX_DEMO_CELL_W", 11))

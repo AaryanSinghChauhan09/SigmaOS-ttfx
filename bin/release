@@ -10,7 +10,7 @@ Usage: bin/release [version]
 
 Cuts a ttfx release: runs the tests, bumps Cargo.toml, tags and pushes, and
 creates the GitHub release with generated notes. That is all a release needs:
-omarchy-pkgs watches this repository's releases (its sync-upstream job), and
+sigmaos-pkgs watches this repository's releases (its sync-upstream job), and
 updates the ttfx package's version and checksum from the new tag on its own.
 
   version  0.4.0 or v0.4.0. Defaults to bumping the last tag's patch number.
@@ -128,4 +128,4 @@ RELEASE_URL="$(gh release create "$TAG" --title "$TAG" --generate-notes)"
 echo
 echo "Released ttfx $TAG"
 echo "  $RELEASE_URL"
-echo "omarchy-pkgs picks it up with its next sync-upstream run."
+echo "sigmaos-pkgs picks it up with its next sync-upstream run."
