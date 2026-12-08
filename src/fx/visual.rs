@@ -521,8 +521,8 @@ mod tests {
             Some(Color::from_rgb(0xab, 0x12, 0xff)),
             Some(Color::from_xterm(0)),
             Some(Color::from_xterm(255)),
-            Some(Color::from_hex("#FfA0b1").unwrap()),
-            Some(Color::from_hex("00ff00").unwrap()),
+            Some(Color::from_rgb(0xFf, 0xA0, 0xb1)),
+            Some(Color::from_rgb(0x00, 0xff, 0x00)),
         ];
         for fg in colors {
             for bg in colors {

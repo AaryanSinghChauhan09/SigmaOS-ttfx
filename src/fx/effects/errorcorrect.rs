@@ -210,7 +210,7 @@ impl Effect for ErrorCorrect {
         };
         let mut memo = Memo {
             error: config.error_color,
-            white: Color::from_hex("ffffff").unwrap(),
+            white: Color::from_rgb(0xff, 0xff, 0xff),
             by_sym: Vec::new(),
             first_wipe: [Frame {
                 visual: Visual(NONE),

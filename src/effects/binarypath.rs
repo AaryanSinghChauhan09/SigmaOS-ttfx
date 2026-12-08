@@ -307,14 +307,14 @@ impl Effect for BinaryPath {
                 .map(|c| Animation::adjust_color_brightness(c, 0.5));
             let collapse_fg_gradient = match &dim_fg_color {
                 Some(dim) => Some(
-                    Gradient::with_steps(&[Color::from_hex("ffffff").unwrap(), *dim], 7, false)
+                    Gradient::with_steps(&[Color::from_rgb(0xff, 0xff, 0xff), *dim], 7, false)
                         .map_err(EngineError::Other)?,
                 ),
                 None => None,
             };
             let collapse_bg_gradient = match &dim_bg_color {
                 Some(dim) => Some(
-                    Gradient::with_steps(&[Color::from_hex("ffffff").unwrap(), *dim], 7, false)
+                    Gradient::with_steps(&[Color::from_rgb(0xff, 0xff, 0xff), *dim], 7, false)
                         .map_err(EngineError::Other)?,
                 ),
                 None => None,

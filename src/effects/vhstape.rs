@@ -302,7 +302,7 @@ impl VhsTape {
                         6,
                         VisualParams {
                             colors: Some(ColorPair::new(
-                                Some(Color::from_hex("ffffff").unwrap()),
+                                Some(Color::from_rgb(0xff, 0xff, 0xff)),
                                 None,
                             )),
                             ..Default::default()
@@ -606,7 +606,7 @@ impl Effect for VhsTape {
                 let input_fg = ch.animation.input_fg_color;
                 let input_bg = ch.animation.input_bg_color;
                 // DYNAMIC_NEUTRAL_GRAY
-                let stable_fg = input_fg.or_else(|| Some(Color::from_hex("808080").unwrap()));
+                let stable_fg = input_fg.or_else(|| Some(Color::from_rgb(0x80, 0x80, 0x80)));
                 self.character_stable_color_map
                     .insert(id, ColorPair::new(stable_fg, input_bg));
                 self.character_final_color_map

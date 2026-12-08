@@ -582,8 +582,8 @@ mod tests {
     #[test]
     fn extrapolated_colors_keep_hex_validation_behavior() {
         use super::shift_color_towards;
-        let black = Color::from_hex("000000").unwrap();
-        let red = Color::from_hex("ff0000").unwrap();
+        let black = Color::from_rgb(0x00, 0x00, 0x00);
+        let red = Color::from_rgb(0xff, 0x00, 0x00);
         // Upstream accepts seven hex digits and parses the first six. Preserve
         // that quirk when extrapolation carries a channel beyond one byte.
         assert_eq!(

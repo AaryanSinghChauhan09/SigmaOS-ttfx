@@ -153,7 +153,7 @@ impl Effect for Decrypt {
         }
 
         // prepare_data_for_decrypt_effect
-        let white = Color::from_hex("ffffff").unwrap();
+        let white = Color::from_rgb(0xff, 0xff, 0xff);
         // final color -> its index; (input symbol, final color) -> the
         // discovered frames
         let mut final_index: HashMap<Color, u32, FxBuild> = HashMap::default();

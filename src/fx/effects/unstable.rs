@@ -169,7 +169,7 @@ impl Effect for Unstable {
             )
             .map_err(other)?;
         let dynamic = e.existing_color_handling() == ExistingColorHandling::Dynamic;
-        let gray = Color::from_hex("808080").unwrap();
+        let gray = Color::from_rgb(0x80, 0x80, 0x80);
         let unstable = config.unstable_color;
         let pair = |a: Color, b: Color| -> Result<Vec<Color>, EngineError> {
             Ok(Gradient::with_steps(&[a, b], 12, false)

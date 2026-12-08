@@ -85,8 +85,8 @@ impl Blackhole {
         let star_symbols = ["*", "'", "`", "¤", "•", "°", "·"];
         let starfield_colors = Gradient::with_steps(
             &[
-                Color::from_hex("#4a4a4d").unwrap(),
-                Color::from_hex("#ffffff").unwrap(),
+                Color::from_rgb(0x4a, 0x4a, 0x4d),
+                Color::from_rgb(0xff, 0xff, 0xff),
             ],
             6,
             false,
@@ -97,7 +97,7 @@ impl Blackhole {
         let mut gradient_map: Vec<Gradient> = Vec::new();
         for color in &starfield_colors {
             gradient_map.push(
-                Gradient::with_steps(&[*color, Color::from_hex("#000000").unwrap()], 10, false)
+                Gradient::with_steps(&[*color, Color::from_rgb(0x00, 0x00, 0x00)], 10, false)
                     .map_err(EngineError::Other)?,
             );
         }
@@ -378,12 +378,12 @@ impl Blackhole {
     /// BlackholeIterator.explode_singularity.
     fn explode_singularity(&mut self, ctx: &mut EngineCtx) -> Result<(), EngineError> {
         let star_colors = [
-            Color::from_hex("#ffcc0d").unwrap(),
-            Color::from_hex("#ff7326").unwrap(),
-            Color::from_hex("#ff194d").unwrap(),
-            Color::from_hex("#bf2669").unwrap(),
-            Color::from_hex("#702a8c").unwrap(),
-            Color::from_hex("#049dbf").unwrap(),
+            Color::from_rgb(0xff, 0xcc, 0x0d),
+            Color::from_rgb(0xff, 0x73, 0x26),
+            Color::from_rgb(0xff, 0x19, 0x4d),
+            Color::from_rgb(0xbf, 0x26, 0x69),
+            Color::from_rgb(0x70, 0x2a, 0x8c),
+            Color::from_rgb(0x04, 0x9d, 0xbf),
         ];
         let dynamic = ctx.terminal.config.existing_color_handling == ExistingColorHandling::Dynamic;
         let characters = {

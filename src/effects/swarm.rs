@@ -131,7 +131,7 @@ impl EffectHooks for Swarm {
 impl Effect for Swarm {
     fn build(&mut self, ctx: &mut EngineCtx) -> Result<(), EngineError> {
         // SwarmIterator.DYNAMIC_CLEAR_COLOR
-        let dynamic_clear_color = Color::from_hex("#ffffff").unwrap();
+        let dynamic_clear_color = Color::from_rgb(0xff, 0xff, 0xff);
         let characters = {
             let filter = CharacterFilter::default();
             ctx.terminal

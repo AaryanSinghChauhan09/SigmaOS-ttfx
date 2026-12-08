@@ -222,8 +222,8 @@ impl Effect for Burn {
         let smoke_symbols: Vec<Sym> = SMOKE_SYMBOLS.iter().map(|s| e.sym(s)).collect();
         let smoke_spectrum = Gradient::with_steps(
             &[
-                Color::from_hex("504F4F").unwrap(),
-                Color::from_hex("C7C7C7").unwrap(),
+                Color::from_rgb(0x50, 0x4F, 0x4F),
+                Color::from_rgb(0xC7, 0xC7, 0xC7),
             ],
             9,
             false,

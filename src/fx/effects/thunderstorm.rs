@@ -149,7 +149,7 @@ impl Thunderstorm {
             strike_flash: Default::default(),
             strike_fade: Default::default(),
             spark_frames: Vec::new(),
-            rain_color: Color::from_hex("aaaaff").unwrap(),
+            rain_color: Color::from_rgb(0xaa, 0xaa, 0xff),
             names: Names {
                 glow: Name::NONE,
                 fade: Name::NONE,
@@ -763,7 +763,7 @@ impl Effect for Thunderstorm {
         // scenes on the text characters
         let dynamic = e.existing_color_handling() == ExistingColorHandling::Dynamic;
         let always = e.existing_color_handling() == ExistingColorHandling::Always;
-        let neutral_gray = Color::from_hex("808080").unwrap();
+        let neutral_gray = Color::from_rgb(0x80, 0x80, 0x80);
         self.text = e.get_characters(
             CharacterFilter::default(),
             CharacterSort::TopToBottomLeftToRight,

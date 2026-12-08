@@ -90,7 +90,7 @@ impl Effect for Print {
             )
             .map_err(other)?;
         let dynamic = e.existing_color_handling() == ExistingColorHandling::Dynamic;
-        let white = Color::from_hex("ffffff").unwrap();
+        let white = Color::from_rgb(0xff, 0xff, 0xff);
         let space = e.sym(" ");
         let mut symbols: Vec<Sym> = BLOCKS.iter().map(|b| e.sym(b)).collect();
         symbols.push(space);

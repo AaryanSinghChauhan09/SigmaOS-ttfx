@@ -649,7 +649,7 @@ impl Effect for Spotlights {
             )
             .map_err(other)?;
         // SpotlightsIterator.DYNAMIC_NEUTRAL_GRAY
-        let gray = Color::from_hex("#808080").unwrap();
+        let gray = Color::from_rgb(0x80, 0x80, 0x80);
         let dynamic = e.existing_color_handling() == ExistingColorHandling::Dynamic;
         let always = e.existing_color_handling() == ExistingColorHandling::Always;
         self.dynamic = dynamic;

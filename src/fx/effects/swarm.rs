@@ -126,7 +126,7 @@ impl Effect for Swarm {
     fn build(&mut self, e: &mut Engine) -> Result<(), EngineError> {
         let config = self.config.clone();
         // SwarmIterator.DYNAMIC_CLEAR_COLOR
-        let dynamic_clear_color = Color::from_hex("#ffffff").unwrap();
+        let dynamic_clear_color = Color::from_rgb(0xff, 0xff, 0xff);
         let flash = config.flash_color;
         let count = e
             .get_characters(

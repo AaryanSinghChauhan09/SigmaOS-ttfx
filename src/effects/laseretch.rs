@@ -412,7 +412,7 @@ impl Effect for LaserEtch {
                 } else {
                     white_cooldown = Some(
                         Gradient::with_steps(
-                            &[cool_last, Color::from_hex("ffffff").unwrap()],
+                            &[cool_last, Color::from_rgb(0xff, 0xff, 0xff)],
                             8,
                             false,
                         )
@@ -430,7 +430,7 @@ impl Effect for LaserEtch {
                         3,
                         VisualParams {
                             colors: Some(ColorPair::new(
-                                Some(Color::from_hex("ffe680").unwrap()),
+                                Some(Color::from_rgb(0xff, 0xe6, 0x80)),
                                 None,
                             )),
                             ..Default::default()

@@ -108,13 +108,13 @@ pub struct Bubbles {
 impl Bubbles {
     pub fn new(config: BubblesConfig) -> Self {
         let rainbow_stops = [
-            Color::from_hex("e81416").unwrap(), // red
-            Color::from_hex("ffa500").unwrap(), // orange
-            Color::from_hex("faeb36").unwrap(), // yellow
-            Color::from_hex("79c314").unwrap(), // green
-            Color::from_hex("487de7").unwrap(), // blue
-            Color::from_hex("4b369d").unwrap(), // indigo
-            Color::from_hex("70369d").unwrap(), // violet
+            Color::from_rgb(0xe8, 0x14, 0x16), // red
+            Color::from_rgb(0xff, 0xa5, 0x00), // orange
+            Color::from_rgb(0xfa, 0xeb, 0x36), // yellow
+            Color::from_rgb(0x79, 0xc3, 0x14), // green
+            Color::from_rgb(0x48, 0x7d, 0xe7), // blue
+            Color::from_rgb(0x4b, 0x36, 0x9d), // indigo
+            Color::from_rgb(0x70, 0x36, 0x9d), // violet
         ];
         let rainbow_gradient =
             Gradient::with_steps(&rainbow_stops, 5, false).expect("rainbow gradient");

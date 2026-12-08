@@ -342,7 +342,7 @@ impl Effect for BinaryPath {
 
         self.collapse = e.name("collapse_scn");
         self.brighten = e.name("brighten_scn");
-        let white = Color::from_hex("ffffff").unwrap();
+        let white = Color::from_rgb(0xff, 0xff, 0xff);
         let spectrum = |a: Color, b: Color, steps: i64| -> Result<Vec<Color>, EngineError> {
             Ok(Gradient::with_steps(&[a, b], steps, false)
                 .map_err(other)?

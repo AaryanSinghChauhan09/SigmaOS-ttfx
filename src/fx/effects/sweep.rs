@@ -136,8 +136,8 @@ impl Effect for Sweep {
             .iter()
             .map(|hex| Color::from_hex(hex).unwrap())
             .collect();
-        let gray_808080 = Color::from_hex("#808080").unwrap();
-        let black = Color::from_hex("000000").unwrap();
+        let gray_808080 = Color::from_rgb(0x80, 0x80, 0x80);
+        let black = Color::from_rgb(0x00, 0x00, 0x00);
 
         let dynamic = e.existing_color_handling() == ExistingColorHandling::Dynamic;
         let mut palette: Vec<Color> = Vec::new();

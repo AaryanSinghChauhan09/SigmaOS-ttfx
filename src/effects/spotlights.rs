@@ -296,7 +296,7 @@ impl EffectHooks for Spotlights {
 impl Effect for Spotlights {
     fn build(&mut self, ctx: &mut EngineCtx) -> Result<(), EngineError> {
         // SpotlightsIterator.DYNAMIC_NEUTRAL_GRAY
-        let dynamic_neutral_gray = Color::from_hex("#808080").unwrap();
+        let dynamic_neutral_gray = Color::from_rgb(0x80, 0x80, 0x80);
         self.spotlights = self.make_spotlights(ctx, self.config.spotlight_count)?;
         let final_gradient = Gradient::new(
             &self.config.final_gradient_stops,

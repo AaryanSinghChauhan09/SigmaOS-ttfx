@@ -114,7 +114,7 @@ impl Print {
         characters: Vec<CharId>,
     ) -> Result<Row, EngineError> {
         let dynamic = ctx.terminal.config.existing_color_handling == ExistingColorHandling::Dynamic;
-        let typing_head_color = Color::from_hex("ffffff").unwrap();
+        let typing_head_color = Color::from_rgb(0xff, 0xff, 0xff);
         let all_spaces = characters
             .iter()
             .all(|&id| ctx.terminal.arena[id.0 as usize].input_symbol == " ");
@@ -308,7 +308,7 @@ impl Effect for Print {
                             final_gradient_mapping
                                 .get(&ch.input_coord)
                                 .cloned()
-                                .unwrap_or_else(|| Color::from_hex("ffffff").unwrap()),
+                                .unwrap_or_else(|| Color::from_rgb(0xff, 0xff, 0xff)),
                         ),
                         None,
                     )

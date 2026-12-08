@@ -249,7 +249,7 @@ impl ErrorCorrect {
                         3,
                         VisualParams {
                             colors: Some(ColorPair::new(
-                                Some(Color::from_hex("ffffff").unwrap()),
+                                Some(Color::from_rgb(0xff, 0xff, 0xff)),
                                 None,
                             )),
                             ..Default::default()

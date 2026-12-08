@@ -196,7 +196,7 @@ fn initialize_raindrop(ctx: &mut EngineCtx, id: CharId) {
         uses_pre,
         Some(&input_symbol),
         Some(ColorPair::new(
-            Some(Color::from_hex("aaaaff").unwrap()),
+            Some(Color::from_rgb(0xaa, 0xaa, 0xff)),
             None,
         )),
     );
@@ -761,7 +761,7 @@ impl Effect for Thunderstorm {
 
         // setup scenes on text characters
         let dynamic = ctx.terminal.config.existing_color_handling == ExistingColorHandling::Dynamic;
-        let dynamic_neutral_gray = Color::from_hex("808080").unwrap();
+        let dynamic_neutral_gray = Color::from_rgb(0x80, 0x80, 0x80);
         let all_chars = {
             let filter = CharacterFilter::default();
             ctx.terminal

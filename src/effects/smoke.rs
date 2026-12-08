@@ -121,7 +121,7 @@ impl Effect for Smoke {
                 self.config.final_gradient_direction,
             )
             .map_err(EngineError::Other)?;
-        let blk = Color::from_hex("000000").unwrap();
+        let blk = Color::from_rgb(0x00, 0x00, 0x00);
         // Gradient(*smoke_gradient_stops, *final_gradient_stops[::-1], steps=(3, 4))
         let smoke_gradient_colors: Vec<Color> = self
             .config

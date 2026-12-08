@@ -195,7 +195,7 @@ impl Effect for Fireworks {
             )
             .map_err(other)?;
         let dynamic = e.existing_color_handling() == ExistingColorHandling::Dynamic;
-        let white = Color::from_hex("FFFFFF").unwrap();
+        let white = Color::from_rgb(0xFF, 0xFF, 0xFF);
         let firework_symbol = e.sym(&config.firework_symbol);
         let pair_spectrum = |a: Color, b: Color| -> Result<Vec<Color>, EngineError> {
             Ok(Gradient::with_steps(&[a, b], 15, false)

@@ -197,7 +197,7 @@ impl Effect for Sweep {
                         1,
                         VisualParams {
                             colors: Some(ColorPair::new(
-                                Some(Color::from_hex("#808080").unwrap()),
+                                Some(Color::from_rgb(0x80, 0x80, 0x80)),
                                 None,
                             )),
                             ..Default::default()
@@ -233,7 +233,7 @@ impl Effect for Sweep {
             } else if dynamic {
                 ColorPair::default()
             } else {
-                ColorPair::new(Some(Color::from_hex("000000").unwrap()), None)
+                ColorPair::new(Some(Color::from_rgb(0x00, 0x00, 0x00)), None)
             };
             {
                 let ch = &mut ctx.terminal.arena[id.0 as usize];

@@ -341,7 +341,7 @@ impl Effect for VhsTape {
             )
             .map_err(other)?;
         let dynamic = e.existing_color_handling() == ExistingColorHandling::Dynamic;
-        let gray = Color::from_hex("808080").unwrap();
+        let gray = Color::from_rgb(0x80, 0x80, 0x80);
 
         let names = ["glitch", "restore", "glitch_wave_mid", "glitch_wave_end"].map(|n| e.name(n));
         let [glitch, restore, wave_mid, wave_end] = names;
@@ -364,7 +364,7 @@ impl Effect for VhsTape {
             }
         }
         let block_sym = e.sym("█");
-        let block = visual(e, block_sym, Some(Color::from_hex("ffffff").unwrap()), None);
+        let block = visual(e, block_sym, Some(Color::from_rgb(0xff, 0xff, 0xff)), None);
         // input symbol -> its visuals in the glitch line colors (NONE: not made)
         let line_colors = config.glitch_line_colors.len();
         let mut glitch_memo: Vec<Visual> = Vec::new();

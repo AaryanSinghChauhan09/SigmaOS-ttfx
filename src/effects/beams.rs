@@ -234,7 +234,7 @@ impl Effect for Beams {
             if ch.is_fill_character {
                 self.character_final_color_map.insert(
                     id,
-                    ColorPair::new(Some(Color::from_hex("#000000").unwrap()), None),
+                    ColorPair::new(Some(Color::from_rgb(0x00, 0x00, 0x00)), None),
                 );
                 continue;
             }

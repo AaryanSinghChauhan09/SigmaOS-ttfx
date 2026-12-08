@@ -142,7 +142,7 @@ impl Effect for Beams {
             .map_err(other)?;
         let handling = e.existing_color_handling();
         let dynamic = handling == ExistingColorHandling::Dynamic;
-        let black = Color::from_hex("#000000").unwrap();
+        let black = Color::from_rgb(0x00, 0x00, 0x00);
         let characters = e.get_characters(ALL_CHARS, CharacterSort::TopToBottomLeftToRight);
 
         let beam_gradient = Gradient::new(

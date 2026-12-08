@@ -167,7 +167,7 @@ impl Decrypt {
             ch.animation
                 .new_scene(false, None, None, "discovered", uses_pre);
         }
-        let white = Color::from_hex("ffffff").unwrap();
+        let white = Color::from_rgb(0xff, 0xff, 0xff);
         if dynamic {
             let fg_gradient = match &input_fg {
                 Some(fg) => Some(

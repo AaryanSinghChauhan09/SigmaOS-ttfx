@@ -258,7 +258,7 @@ impl Fireworks {
             };
             self.character_final_color_map.insert(id, final_colors);
         }
-        let white = Color::from_hex("FFFFFF").unwrap();
+        let white = Color::from_rgb(0xFF, 0xFF, 0xFF);
         let shells = self.shells.clone();
         for firework_shell in shells {
             let shell_color = *ctx.rng.choice(&self.config.firework_colors);

@@ -49,7 +49,7 @@ impl Default for TerminalConfig {
             tab_width: 4,
             xterm_colors: false,
             no_color: false,
-            terminal_background_color: Color::from_hex("000000").unwrap(),
+            terminal_background_color: Color::from_rgb(0x00, 0x00, 0x00),
             existing_color_handling: ExistingColorHandling::Ignore,
             wrap_text: false,
             frame_rate: 60,

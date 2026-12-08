@@ -231,8 +231,8 @@ impl Effect for LaserEtch {
         let spawn = e.name("spawn");
         let caret = e.sym("^");
         self.space = e.sym(" ");
-        let yellow = Color::from_hex("ffe680").unwrap();
-        let white = Color::from_hex("ffffff").unwrap();
+        let yellow = Color::from_rgb(0xff, 0xe6, 0x80);
+        let white = Color::from_rgb(0xff, 0xff, 0xff);
         let cool = |stops: &[Color]| -> Result<Vec<Color>, EngineError> {
             Ok(Gradient::with_steps(stops, 8, false)
                 .map_err(other)?

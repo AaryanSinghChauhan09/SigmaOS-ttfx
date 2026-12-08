@@ -154,7 +154,7 @@ impl Effect for Overflow {
             let color = final_gradient_mapping
                 .get(&coord)
                 .cloned()
-                .unwrap_or_else(|| Color::from_hex("000000").unwrap());
+                .unwrap_or_else(|| Color::from_rgb(0x00, 0x00, 0x00));
             self.character_final_color_map.insert(id, color);
         }
         let (lower_range, upper_range) = self.config.overflow_cycles_range;

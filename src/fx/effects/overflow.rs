@@ -179,7 +179,7 @@ impl crate::fx::run::Effect for Overflow {
         }
         // the real rows, top to bottom, in their final appearance
         let dynamic = e.existing_color_handling() == ExistingColorHandling::Dynamic;
-        let black = Color::from_hex("000000").unwrap();
+        let black = Color::from_rgb(0x00, 0x00, 0x00);
         for group in e.get_characters_grouped(fills_filter, CharacterGroup::RowTopToBottom) {
             let start = self.slots.len();
             for &slot in &group {

@@ -85,8 +85,8 @@ impl EffectHooks for Crumble {
 impl Effect for Crumble {
     fn build(&mut self, ctx: &mut EngineCtx) -> Result<(), EngineError> {
         // CrumbleIterator.DYNAMIC_NEUTRAL_GRAY
-        let dynamic_neutral_gray = Color::from_hex("#808080").unwrap();
-        let white = Color::from_hex("#ffffff").unwrap();
+        let dynamic_neutral_gray = Color::from_rgb(0x80, 0x80, 0x80);
+        let white = Color::from_rgb(0xff, 0xff, 0xff);
 
         let final_gradient = Gradient::new(
             &self.config.final_gradient_stops,
