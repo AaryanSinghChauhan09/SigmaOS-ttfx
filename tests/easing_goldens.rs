@@ -63,16 +63,12 @@ fn easing_matches_python_bit_exactly() {
             // (measured max 2.3e-16 absolute on macOS), so other platforms get
             // the boundary-tolerant assertion instead. Quantized effect output
             // absorbs this either way.
-            let within_tolerance = if cfg!(all(target_os = "linux", target_env = "gnu")) {
-                // CubicBezier tolerates 1 ulp even here: in optimized builds
-                // LLVM const-folds some powf calls, which can differ from
-                // runtime libm by an ulp.
-                let tolerance = if matches!(easing, Easing::CubicBezier(..)) {
-                    1
-                } else {
-                    0
-                };
-                actual.to_bits().abs_diff(expected.to_bits()) <= tolerance
+            // Only Linear is pure arithmetic; every other easing routes
+            // through libm powf/sqrt/sin/cos, whose last-ulp result varies
+            // across glibc builds — so all libm-backed easings get the
+            // boundary-tolerant assertion on every platform.
+            let within_tolerance = if matches!(easing, Easing::Linear) {
+                actual.to_bits() == expected.to_bits()
             } else {
                 (actual - expected).abs() <= 1e-15
             };
