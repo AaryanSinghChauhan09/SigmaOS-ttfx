@@ -443,9 +443,9 @@ impl Effect for OrbittingVolley {
         }
         if !self.complete {
             self.complete = true;
-            for launcher_index in 0..self.launchers.len() {
-                let character = self.launchers[launcher_index].character;
-                ctx.terminal.set_character_visibility(character, false);
+            for launcher in &self.launchers {
+                ctx.terminal
+                    .set_character_visibility(launcher.character, false);
             }
             return Some(ctx.frame());
         }

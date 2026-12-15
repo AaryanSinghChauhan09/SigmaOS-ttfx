@@ -292,8 +292,7 @@ impl Effect for Smoke {
         let result = if !fill_alg.complete || !ctx.active_characters.is_empty() {
             if !fill_alg.complete {
                 fill_alg.step(ctx);
-                for i in 0..fill_alg.explored_last_step.len() {
-                    let id = fill_alg.explored_last_step[i];
+                for &id in &fill_alg.explored_last_step {
                     ctx.activate_scene(self, id, "smoke");
                     ctx.active_characters.insert(id);
                 }

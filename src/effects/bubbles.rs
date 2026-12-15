@@ -320,8 +320,7 @@ impl Bubbles {
     fn bubble_move(&mut self, ctx: &mut EngineCtx, bubble: &mut Bubble) {
         ctx.motion_move(self, bubble.anchor_char);
         self.bubble_set_character_coordinates(ctx, bubble);
-        for i in 0..bubble.characters.len() {
-            let id = bubble.characters[i];
+        for &id in &bubble.characters {
             ctx.step_animation(self, id);
         }
     }

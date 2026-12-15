@@ -174,13 +174,13 @@ impl Bubbles {
             .expect("pop_out event");
         }
         let (pop_1, pop_out) = (self.pop_1, self.pop_out);
-        for k in start..start + n {
-            let slot = self.chars[k];
+        let slots = self.chars[start..start + n].to_vec();
+        for &slot in &slots {
             e.activate_scene_name(self, slot, pop_1);
             e.activate_path_name(self, slot, pop_out);
         }
-        for k in start..start + n {
-            e.active_insert(self.chars[k]);
+        for &slot in &slots {
+            e.active_insert(slot);
         }
     }
 
