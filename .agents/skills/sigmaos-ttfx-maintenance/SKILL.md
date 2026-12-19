@@ -1,6 +1,6 @@
 ---
 name: sigmaos-ttfx-maintenance
-description: Maintain SigmaOS-ttfx (sigmaos): Maintain SigmaOS-ttfx implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-ttfx (sigmaos): Maintain SigmaOS-ttfx implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-ttfx Maintenance & Parity Skill
