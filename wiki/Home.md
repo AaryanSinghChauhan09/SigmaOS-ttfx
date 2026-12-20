@@ -1,6 +1,6 @@
 # SigmaOS-ttfx
 
-SigmaOS -ttfx component.
+> Forked from SigmaOS/ttfx (MIT). See `SIGMAOS_FORK.md`.
 
 ## Overview
 
