@@ -1,6 +1,6 @@
 [component]
 name = "ttfx"
-description = "SigmaOS-ttfx — Terminal component for SigmaOS."
+description = "Terminal text effects - pipe text through a single static binary and pick an effect"
 id = "sigmaos-ttfx"
 kind = "component"
 license = "GPL-3.0-or-later"

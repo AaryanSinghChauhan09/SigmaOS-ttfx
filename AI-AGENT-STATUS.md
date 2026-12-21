@@ -7,11 +7,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-ttfx
-- **Description:** SigmaOS-ttfx — Terminal component for SigmaOS.
+- **Description:** Terminal text effects - pipe text through a single static binary and pick an effect
 - **Implementation:** Rust — 124 source file(s), ~48354 LOC + 10 shell script(s), ~658 LOC
 - **Language:** rust · **Maturity:** implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs: refresh STATUS.md what's-next + skill maturity + generated snapshots (2026-12-21)
+- **Last commit:** docs: normalize fork attribution + refresh README/wiki identity (2026-12-21)
 - **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
