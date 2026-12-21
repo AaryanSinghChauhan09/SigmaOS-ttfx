@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-ttfx
 - **Description:** > Forked from SigmaOS/ttfx (MIT). See `SIGMAOS_FORK.md`
-- **Implementation:** Rust crate — 118 source file(s), ~47134 LOC
+- **Implementation:** Rust — 124 source file(s), ~48354 LOC + 10 shell script(s), ~658 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** `tests/` present · **CI workflows:** 1
 - **Last commit:** docs: fix broken local links and missing referenced files (2026-12-21)
