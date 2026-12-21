@@ -1,6 +1,6 @@
 # SigmaOS-ttfx Component Wiki
 
-SigmaOS SigmaOS-ttfx component
+Terminal text effects - pipe text through a single static binary and pick an effect
 
 ## Overview
 
