@@ -151,7 +151,7 @@ Making that possible meant reproducing upstream's quirks deliberately, not "fixi
 Python's banker's rounding, gradients built from integer floor division rather than float
 interpolation, a bezier arc-length approximation that drops its final segment, and looping
 scenes that report themselves complete on every tick. They're catalogued in
-[`plan.md`](plan.md); the places where Python's unordered iteration had to be pinned down are
+`plan.md`; the places where Python's unordered iteration had to be pinned down are
 in [`docs/ordering-inventory.md`](docs/ordering-inventory.md).
 
 **Two deliberate differences.** Random number generation is not bit-compatible with CPython —
