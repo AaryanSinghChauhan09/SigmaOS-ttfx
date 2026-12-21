@@ -1,7 +1,5 @@
 # SigmaOS-ttfx
 
-> Forked from SigmaOS/ttfx (MIT). See `SIGMAOS_FORK.md`.
-
 ## Overview
 
 `SigmaOS-ttfx` is a SigmaOS component repository. It follows the fleet-wide
