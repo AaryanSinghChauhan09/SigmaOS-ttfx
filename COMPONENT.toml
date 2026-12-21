@@ -1,6 +1,6 @@
 [component]
 name = "ttfx"
-description = "> Forked from SigmaOS/ttfx (MIT). See `SIGMAOS_FORK.md`"
+description = "SigmaOS-ttfx — Terminal component for SigmaOS."
 id = "sigmaos-ttfx"
 kind = "component"
 license = "GPL-3.0-or-later"
