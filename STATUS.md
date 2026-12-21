@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS -ttfx component
+- **Description:** Terminal text effects - pipe text through a single static binary and pick an effect
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `ttfx` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
