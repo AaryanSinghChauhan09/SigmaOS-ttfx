@@ -6,7 +6,7 @@ Terminal text effects - pipe text through a single static binary and pick an eff
 
 SigmaOS-ttfx is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-ttfx`, `ttfx`
 
 **Depends on:** (none)
 
