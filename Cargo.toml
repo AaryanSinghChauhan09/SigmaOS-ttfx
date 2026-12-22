@@ -2,7 +2,7 @@
 name = "ttfx"
 version = "0.1.0"
 edition = "2021"
-description = "Terminal text effects — a Rust port of terminaltexteffects (TTE)"
+description = "Terminal text effects - pipe text through a single static binary and pick an effect"
 license = "GPL-3.0-or-later"
 
 [dependencies]
