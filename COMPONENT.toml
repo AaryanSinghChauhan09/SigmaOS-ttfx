@@ -1,5 +1,5 @@
 [component]
-name = "ttfx"
+name = "SigmaOS-ttfx"
 description = "Terminal text effects - pipe text through a single static binary and pick an effect"
 id = "sigmaos-ttfx"
 kind = "component"
