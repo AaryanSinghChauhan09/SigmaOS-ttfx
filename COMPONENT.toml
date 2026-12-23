@@ -15,4 +15,4 @@ provides = ["sigmaos-ttfx", "ttfx"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
