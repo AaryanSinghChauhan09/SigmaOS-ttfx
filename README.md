@@ -199,8 +199,8 @@ would surface.
 
 ## License
 
-MIT — see [LICENSE](LICENSE), which carries both this project's copyright and the original
-TerminalTextEffects copyright, and [NOTICE](NOTICE) for the attribution in full.
+GPL-3.0-or-later — see [LICENSE](LICENSE); [NOTICE](NOTICE) carries the original
+TerminalTextEffects attribution in full.
 ## Documentation
 
 Wiki documentation is available in the SigmaOS Wiki Staging repository:
